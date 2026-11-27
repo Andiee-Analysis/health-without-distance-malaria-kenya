@@ -1,88 +1,136 @@
-Health Without Distance: Malaria in Kenya 🇰🇪
 
-Overview
+  🌍 Health Without Distance
 
-Health Without Distance is an exploratory initiative investigating how data science, mathematical modelling, machine learning, and artificial intelligence could contribute to healthcare access where geographical distance creates barriers to timely care.
+🦟 Malaria in Kenya
+
+Can data, mathematics and AI help make healthcare less dependent on geographical distance?
+
+  🌍 Overview
+
+Health Without Distance is an exploratory initiative investigating how data science, mathematical modelling, machine learning and artificial intelligence could contribute to healthcare access where geographical distance creates barriers to timely care.
 
 This repository contains the first disease-focused case study:
 
-Malaria in Kenya.
+🦟 Malaria in Kenya
 
-The project explores the journey from raw health and environmental data to statistical analysis, mathematical modelling, machine learning, model evaluation, explainability, and eventually a prototype decision-support concept for remote healthcare.
+The project follows the journey from raw health and environmental data to statistics → mathematics → machine learning → explainability → remote healthcare decision support.
 
-Research Question
+
+  🔬 Research Question
+
 Can malaria-related health, environmental, geographic, and accessibility data be used to build interpretable predictive models that could support malaria testing, referral, or public-health decision-making in remote settings?
 
-Project Objectives
-Identify appropriate malaria datasets relevant to Kenya.
-Understand and document the available data.
-Perform exploratory data analysis.
-Investigate statistical relationships within the data.
-Develop an interpretable baseline mathematical model.
-Develop and compare machine-learning models where appropriate.
-Evaluate the models using relevant statistical and healthcare metrics.
-Investigate model explainability and limitations.
-Explore how such models could contribute to remote healthcare decision-support systems.
-Document the complete research and development process publicly.
+  🎯 Project Objectives
 
-Project Pipeline
-Problem Definition → Data Collection → Data Understanding → Data Cleaning → Exploratory Data Analysis → Statistical Analysis → Mathematical Modelling → Machine Learning → Model Evaluation → Explainability → Remote Healthcare Prototype
+  Identify appropriate malaria datasets relevant to Kenya
+
+  Understand and document the available data
+
+   Perform exploratory data analysis
+
+   Investigate statistical and mathematical relationships
+
+   Develop an interpretable baseline model
+
+   Develop and compare machine-learning models
+
+   Evaluate models using appropriate statistical and healthcare metrics
+
+   Investigate model explainability
+
+  Explore remote healthcare decision-support concepts
+
+  Document the complete research and development journey publicly
+
+  🧭 Project Roadmap
+
+01. Problem Definition
+↓
+02. Data Collection
+↓
+03. Data Understanding
+↓
+04. Data Cleaning
+↓
+05. Exploratory Data Analysis
+↓
+06. Statistical Analysis
+↓
+07. Mathematical Modelling
+↓
+08. Machine Learning
+↓
+09. Model Evaluation
+↓
+10. Explainability
+↓
+11. Remote Healthcare Prototype
 
 
-Current Status
-🟡 Phase 1: Project setup and data research
+  🚦 Current Status
 
-Current work:
+🟡 Phase 1: Project Setup & Data Research
 
-Define initial project concept
-Create GitHub repository
-Define repository structure
-Identify suitable malaria datasets
-Document dataset sources
-Perform initial data exploration
-Define the modelling problem based on available data
+Define initial project concept	✅ Complete
 
+Create GitHub repository	✅ Complete
 
-Repository Structure
-data/
-    raw/          Original datasets
-    processed/    Cleaned and transformed datasets
+Create project README	✅ Complete
 
-notebooks/
-    Exploratory analysis and modelling notebooks
+Identify suitable malaria datasets	🔄 Next
 
-src/
-    Reusable Python code
+Document dataset sources	⏳ Pending
 
-docs/
-    Research notes, methodology, ethics, and limitations
+Perform initial data exploration	⏳ Pending
 
-reports/
-    Figures and project outputs
+Define modelling problem from data	⏳ Pending
+
+  🗂️ Repository Structure
+
+health-without-distance-malaria-kenya  
+📂 data
+📂 notebooks 
+📂 src 
+📂 docs 
 
 
-Technology
-The project will primarily use:
+   🛠️ Technology
 
-Python
-Jupyter Notebook
-pandas
-NumPy
-Matplotlib
-Seaborn
-scikit-learn
-SciPy
-statsmodels
-Additional tools may be introduced as the project develops.
+Programming-Python
 
-Important Disclaimer!
+Analysis-Jupyter Notebook
+
+Data-pandas, NumPy
+
+Visualisation-Matplotlib, Seaborn
+
+Statistics-SciPy, statsmodels
+
+Machine Learning-scikit-learn
+
+⚠️ Medical & Research Disclaimer
+
 This repository is an exploratory data science and machine-learning project.
 
 It is not a medical device and is not intended to diagnose malaria, recommend treatment, or replace qualified healthcare professionals or approved diagnostic testing.
 
 Any predictive models developed in this repository should be considered research demonstrations unless appropriately validated for clinical use.
 
-Health Without Distance
-This project is part of the broader Health Without Distance initiative exploring the question:
+🌍 Health Without Distance
 
-How can data, mathematics, and artificial intelligence help reduce the impact of geographical distance on access to healthcare?
+This project is part of the broader Health Without Distance initiative.
+
+The initiative explores one central question:
+
+What if distance didn't determine the healthcare you could access?
+Through data science, mathematics, machine learning and responsible AI, the project explores technologies that could contribute to more accessible healthcare systems
+
+🦟 Case Study #001
+
+Malaria in Kenya 🇰🇪
+
+📍 Current stage: Data Research
+📊 Next: Dataset Discovery & Evaluation
+🤖 ML Model: Not yet developed
+
+⭐ Follow the repository to watch the project develop from question → data → mathematics → AI.
