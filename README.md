@@ -1,136 +1,169 @@
 
   🌍 Health Without Distance
 
-🦟 Malaria in Kenya
+AI, Data Science & Healthcare Access in Africa
 
 Can data, mathematics and AI help make healthcare less dependent on geographical distance?
 
-  🌍 Overview
+  🌍 About the Initiative
 
-Health Without Distance is an exploratory initiative investigating how data science, mathematical modelling, machine learning and artificial intelligence could contribute to healthcare access where geographical distance creates barriers to timely care.
+Health Without Distance is an exploratory research initiative investigating how data science, mathematical modelling and artificial intelligence could contribute to improving healthcare access in underserved communities, particularly in Africa
 
-This repository contains the first disease-focused case study:
+The initiative explores the potential of locally relevant and representative data to support the development of AI models that better reflect African populations, healthcare environments and real-world challenges.
 
-🦟 Malaria in Kenya
+At its core is one question:
 
-The project follows the journey from raw health and environmental data to statistics → mathematics → machine learning → explainability → remote healthcare decision support.
+What becomes possible when AI is developed with the right data, for the communities it is intended to serve?
 
+Through research, experimentation and practical case studies, Health Without Distance explores the intersection of:
 
-  🔬 Research Question
+🌍 AI for Impact - Investigating practical applications of AI to address real-world healthcare challenges.
 
-Can malaria-related health, environmental, geographic, and accessibility data be used to build interpretable predictive models that could support malaria testing, referral, or public-health decision-making in remote settings?
+🤝 AI for Good - Exploring responsible and beneficial applications of data science and artificial intelligence.
 
-  🎯 Project Objectives
+❤️ AI for Humanity - Keeping people, accessibility and underserved communities at the centre of technological development.
 
-  Identify appropriate malaria datasets relevant to Kenya
+The objective is to move beyond theoretical discussions and investigate practical possibilities, documenting the journey from data discovery and statistical analysis to mathematical modelling, machine learning, explainability and potential healthcare decision-support solutions.
 
-  Understand and document the available data
+🔬 Case Study #001: Malaria in Kenya 🇰🇪
 
-   Perform exploratory data analysis
+The first case study investigates how malaria-related health, environmental, geographical and accessibility data could contribute to developing interpretable models that support healthcare assessment and decision-making in remote settings.
 
-   Investigate statistical and mathematical relationships
+Malaria provides an opportunity to explore the relationship between disease-related data, environmental factors, geographical accessibility and the potential application of AI in healthcare.
 
-   Develop an interpretable baseline model
+An important dimension of this research is understanding how data availability, quality and representativeness influence the development and performance of predictive models in African healthcare contexts.
 
-   Develop and compare machine-learning models
+Research Question
 
-   Evaluate models using appropriate statistical and healthcare metrics
+Can locally relevant malaria-related data be used to develop interpretable predictive models that could support healthcare assessment, testing, referral or public-health decision-making in remote settings in Kenya?
 
-   Investigate model explainability
+Research Objectives
 
-  Explore remote healthcare decision-support concepts
+Identify and evaluate relevant malaria datasets for Kenya.
 
-  Document the complete research and development journey publicly
+Understand data availability, quality, limitations and representativeness.
 
-  🧭 Project Roadmap
+Perform exploratory data analysis to identify patterns and relationships.
 
-01. Problem Definition
-↓
-02. Data Collection
-↓
-03. Data Understanding
-↓
-04. Data Cleaning
-↓
-05. Exploratory Data Analysis
-↓
-06. Statistical Analysis
-↓
-07. Mathematical Modelling
-↓
-08. Machine Learning
-↓
-09. Model Evaluation
-↓
-10. Explainability
-↓
-11. Remote Healthcare Prototype
+Investigate statistical and mathematical relationships between relevant variables.
 
+Establish interpretable baseline models where the data supports a suitable prediction task.
 
-  🚦 Current Status
+Develop and compare appropriate machine-learning models.
 
-🟡 Phase 1: Project Setup & Data Research
+Evaluate model performance, reliability and potential biases.
 
-Define initial project concept	✅ Complete
+Investigate model explainability and interpretability.
 
-Create GitHub repository	✅ Complete
+Explore the potential application of findings in remote healthcare decision-support concepts.
 
-Create project README	✅ Complete
+Document the complete research and development journey openly.
 
-Identify suitable malaria datasets	🔄 Next
+🧭 Research Methodology & Roadmap
 
-Document dataset sources	⏳ Pending
+The project follows a progressive approach, moving from data foundations to potential AI applications.
 
-Perform initial data exploration	⏳ Pending
+01 Problem Definition
 
-Define modelling problem from data	⏳ Pending
+02 Dataset Discovery & Collection
 
-  🗂️ Repository Structure
+03 Data Understanding & Assessment
 
-health-without-distance-malaria-kenya  
-📂 data
-📂 notebooks 
-📂 src 
-📂 docs 
+04 Data Cleaning & Preparation
 
+05 Exploratory Data Analysis
 
-   🛠️ Technology
+06 Statistical Analysis
 
-Programming-Python
+07 Mathematical Modelling
 
-Analysis-Jupyter Notebook
+08 Machine Learning
 
-Data-pandas, NumPy
+09 Model Evaluation & Validation
 
-Visualisation-Matplotlib, Seaborn
+10 Explainable AI
 
-Statistics-SciPy, statsmodels
+11 Remote Healthcare Decision-Support Exploration
 
-Machine Learning-scikit-learn
+Each phase will be documented through research notes, experiments, code and findings.
+
+The modelling approach will be informed by the available data rather than assuming that a particular prediction task or model is appropriate from the outset.
+
+🚦 Current Project Status
+
+Define research concept ✅ Complete
+
+Create GitHub repository ✅ Complete
+
+Establish research roadmap ✅ Complete
+
+Identify suitable malaria datasets 🔄 In progress
+
+Document dataset sources ⏳ Pending
+
+Initial data exploration ⏳ Pending
+
+Define modelling problem ⏳ Pending
+
+Develop baseline model ⏳ Pending
+
+Current focus: Dataset discovery, evaluation and understanding.
+
+Machine-learning models: Not yet developed.
+
+🗂️ Repository Structure
+
+health-without-distance-malaria-kenya/
+├── data/           # Research datasets
+├── notebooks/      # Exploratory analysis and experiments
+├── src/            # Python scripts and model development
+├── docs/           # Research documentation and findings
+└── README.md
+
+🛠️ Technology & Tools
+
+Programming: Python
+
+Analysis: Jupyter Notebook
+
+Data manipulation:  pandas, NumPy
+
+Visualisation:  Matplotlib, Seaborn
+
+Statistics: SciPy, statsmodels
+
+Machine Learning : scikit-learn
+
+Version Control : Git, GitHub
+
+Additional technologies may be introduced as the research develops.
 
 ⚠️ Medical & Research Disclaimer
 
-This repository is an exploratory data science and machine-learning project.
+This repository contains exploratory data science and machine-learning research.
 
-It is not a medical device and is not intended to diagnose malaria, recommend treatment, or replace qualified healthcare professionals or approved diagnostic testing.
+It is not a medical device and is not intended to diagnose malaria, recommend treatment or replace qualified healthcare professionals or approved diagnostic testing.
 
-Any predictive models developed in this repository should be considered research demonstrations unless appropriately validated for clinical use.
+Any predictive models developed will be considered research demonstrations unless appropriately validated for their intended use.
 
-🌍 Health Without Distance
+The project recognises the importance of data quality, privacy, representative datasets, clinical oversight and responsible AI development.
 
-This project is part of the broader Health Without Distance initiative.
+🌍 The Bigger Vision
 
-The initiative explores one central question:
+Health Without Distance is built around the belief that technological progress should consider the needs of the people and communities it is intended to serve.
 
-What if distance didn't determine the healthcare you could access?
-Through data science, mathematics, machine learning and responsible AI, the project explores technologies that could contribute to more accessible healthcare systems
+Artificial intelligence presents opportunities to explore new approaches to healthcare accessibility. However, its potential depends on more than algorithms. It also depends on the availability of relevant data, appropriate infrastructure, responsible development and an understanding of local contexts.
 
-🦟 Case Study #001
+Through open research and practical experimentation, this initiative aims to contribute to the ongoing conversation about AI, healthcare accessibility and the representation of African populations in technological development.
 
-Malaria in Kenya 🇰🇪
+The ambition is not simply to build AI models, but to investigate what AI could make possible when data, technology and human needs come together.
+
+🦟 Case Study #001 - Malaria in Kenya
 
 📍 Current stage: Data Research
-📊 Next: Dataset Discovery & Evaluation
-🤖 ML Model: Not yet developed
 
-⭐ Follow the repository to watch the project develop from question → data → mathematics → AI.
+📊 Next milestone: Dataset Discovery & Evaluation
+
+🤖 Machine-learning model: Not yet developed
+
+Follow the journey from question → data → mathematics → machine learning → potential impact.
