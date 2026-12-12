@@ -97,11 +97,11 @@ Create GitHub repository ✅ Complete
 
 Establish research roadmap ✅ Complete
 
-Identify suitable malaria datasets 🔄 In progress
+Identify suitable malaria datasets ✅ Complete
+
+Initial data exploration ✅ Complete
 
 Document dataset sources ⏳ Pending
-
-Initial data exploration ⏳ Pending
 
 Define modelling problem ⏳ Pending
 
