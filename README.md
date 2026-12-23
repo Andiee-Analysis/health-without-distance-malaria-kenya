@@ -148,6 +148,18 @@ Any predictive models developed will be considered research demonstrations unles
 
 The project recognises the importance of data quality, privacy, representative datasets, clinical oversight and responsible AI development.
 
+⚠️ Data Availability
+
+This project uses individual-level data from the Kenya Demographic and Health Survey (KDHS) 2022.
+
+The underlying survey microdata are subject to access restrictions and are therefore not included in this repository.
+
+Researchers interested in reproducing the analysis must obtain the relevant datasets through the authorised DHS data access process.
+
+Once access has been granted, place the required Stata files in the local data/raw/ directory before running the notebooks.
+
+The notebooks, analytical code and documentation are provided to support transparency and reproducibility.
+
 🌍 The Bigger Vision
 
 Health Without Distance is built around the belief that technological progress should consider the needs of the people and communities it is intended to serve.
