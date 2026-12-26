@@ -150,7 +150,7 @@ The project recognises the importance of data quality, privacy, representative d
 
 ⚠️ Data Availability
 
-This project uses individual-level data from the Kenya Demographic and Health Survey (KDHS) 2022.
+This project uses individual-level data from the Kenya Malaria Indicators Survey 2020.
 
 The underlying survey microdata are subject to access restrictions and are therefore not included in this repository.
 
