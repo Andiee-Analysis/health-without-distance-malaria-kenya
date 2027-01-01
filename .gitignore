@@ -18,3 +18,9 @@ __pycache__/
 # Temporary files
 .DS_Store
 Thumbs.db
+
+# Restricted statistical data formats
+*.DTA
+*.dta
+*.sav
+*.sas7bdat
