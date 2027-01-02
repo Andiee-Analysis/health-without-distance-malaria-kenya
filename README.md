@@ -83,7 +83,7 @@ The prototype demonstrates how an existing baseline model can be integrated into
 
 ## 🖥️ Prototype Preview
 
-![Health Without Distance Prototype](docs/images/prototype-preview.png)
+![Health Without Distance Prototype](docs/prototype-preview.png)
 
 ## Phase B – Researching an Improved Malaria Assessment Framework
 
